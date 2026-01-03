@@ -1,0 +1,27 @@
+@use 'variables' as v;
+
+.card {
+  border: 1px solid #222;
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  p {
+    margin: 0.8rem 0;
+    color: v.$text-muted;
+  }
+
+  a {
+    color: v.$accent;
+    text-decoration: none;
+  }
+
+  &:hover {
+    border-color: v.$accent;
+  }
+}

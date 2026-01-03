@@ -1,0 +1,15 @@
+// scss/_base.scss
+@use 'variables' as v;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: v.$font-main;
+  background-color: v.$bg-dark;
+  color: v.$text-main;
+  line-height: 1.6;
+}
