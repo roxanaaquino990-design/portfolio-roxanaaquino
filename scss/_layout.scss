@@ -1,5 +1,15 @@
 @use 'variables' as v;
 
+/* Contenedor principal mejor balanceado */
+.container {
+  max-width: 900px; /* ajuste más cómodo para desktop */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+
 /* HEADER */
 .header {
   border-bottom: 1px solid #222;
@@ -36,6 +46,13 @@
 }
 
 /* HERO */
+
+.hero {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .hero {
   display: grid;
   grid-template-columns: 2.5fr 1fr;
@@ -262,4 +279,23 @@
   opacity: 0.9;
   transition: opacity 0.2s ease;
 }
+
+.footer {
+  margin-top: 8rem;
+  padding: 2rem 0;
+  border-top: 1px solid #222;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center; 
+}
+
+.footer p {
+  font-size: 0.8rem;
+  color: #666;
+}
+
 
