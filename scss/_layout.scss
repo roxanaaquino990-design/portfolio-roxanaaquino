@@ -2,13 +2,10 @@
 
 /* Contenedor principal mejor balanceado */
 .container {
-  max-width: 900px; /* ajuste más cómodo para desktop */
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
+  max-width: 760px; // 👈 ESTE es el número clave
+  margin: 0 auto;
+  padding: 0 1rem;
 }
-
 
 /* HEADER */
 .header {
@@ -94,27 +91,27 @@
   }
 
   @media (max-width: 768px) {
-  .hero {
-    grid-template-columns: 1fr;
-    text-align: center;
+    .hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .hero-description {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-image {
+      margin-top: 2.5rem;
+    }
   }
 
-  .hero-description {
-    margin-left: auto;
-    margin-right: auto;
+  @media (max-width: 768px) {
+    .project-status {
+      margin-top: 6rem;
+      margin-bottom: 6rem;
+    }
   }
-
-  .hero-image {
-    margin-top: 2.5rem;
-  }
-}
-
-@media (max-width: 768px) {
-  .project-status {
-    margin-top: 6rem;
-    margin-bottom: 6rem;
-  }
-}
 
 
   .nav-links {
@@ -131,6 +128,7 @@
     margin-top: 2rem;
   }
 }
+
 .blog {
   margin-top: 6rem;
 }
@@ -148,6 +146,7 @@
   margin-bottom: 8rem;
   max-width: 600px;
 }
+
 .project-status h2 {
   font-size: 1.6rem;
   margin-bottom: 1.5rem;
@@ -158,6 +157,7 @@
   line-height: 1.7;
   color: #b5b5b5;
 }
+
 .project-list {
   margin-top: 2rem;
   margin-bottom: 2.5rem;
@@ -174,6 +174,7 @@
   content: "— ";
   color: #c084fc;
 }
+
 .project-link {
   display: inline-block;
   margin-top: 1rem;
@@ -229,6 +230,7 @@
   margin-bottom: 8rem;
   max-width: 600px;
 }
+
 .contact h2 {
   font-size: 1.6rem;
   margin-bottom: 1.5rem;
@@ -257,6 +259,7 @@
     margin-bottom: 6rem;
   }
 }
+
 .project-gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -290,12 +293,10 @@
   max-width: 900px;
   margin: 0 auto;
   padding: 0 1rem;
-  text-align: center; 
+  text-align: center;
 }
 
 .footer p {
   font-size: 0.8rem;
   color: #666;
 }
-
-

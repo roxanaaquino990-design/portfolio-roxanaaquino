@@ -12,6 +12,13 @@ body {
   line-height: 1.6;
 }
 
+/* Contenedor principal mejor balanceado */
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
 /* HEADER */
 .header {
   border-bottom: 1px solid #222;
@@ -46,6 +53,12 @@ body {
 }
 
 /* HERO */
+.hero {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .hero {
   display: grid;
   grid-template-columns: 2.5fr 1fr;
@@ -267,6 +280,24 @@ body {
   border-radius: 6px;
   opacity: 0.9;
   transition: opacity 0.2s ease;
+}
+
+.footer {
+  margin-top: 8rem;
+  padding: 2rem 0;
+  border-top: 1px solid #222;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.8rem;
+  color: #666;
 }
 
 .card {
